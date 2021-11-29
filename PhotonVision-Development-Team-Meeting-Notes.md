@@ -1,1 +1,1 @@
-Welcome to the PhotonVision Meeting Note!
+Welcome to the PhotonVision Meeting Notes!
