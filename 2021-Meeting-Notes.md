@@ -1,6 +1,6 @@
 # November 23rd, 2021 at 7:00 PM EST
 
-Attendees: Matt, Gerthworm, Banks, Mohammad, Jason
+Attendees: Matt, Chris, Banks, Mohammad, Jason
 
 
 
@@ -46,7 +46,7 @@ Attendees: Matt, Gerthworm, Banks, Mohammad, Jason
 
 # August 25th, 2021 at 9:00 PM EDT
 
-Attendees: Matt, Mohammad, Krish, Banks, Declan, Gerthworm, Jason
+Attendees: Matt, Mohammad, Krish, Banks, Declan, Chris, Jason
 
 
 
