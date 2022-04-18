@@ -4,5 +4,8 @@ The acceleration takes care of capturing the image via MMAL, thresholding it wit
 
 This only works on Pi3 based platforms as the OpenGL drivers on Pi4 do not support the features used that enable the zero-copy to the CPU.
 
+## Pi3 Details
+Declan pls fill in here
+
 # Summer 2023 Goal
 To make more platforms as performant as the Pi3+PiCam. The current targets are Pi4 (via libcamera) and Nvidia Jetson (via v4l + CUDA shared memory).
