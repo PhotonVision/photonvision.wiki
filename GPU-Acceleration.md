@@ -17,14 +17,14 @@ Since Bullseye, the Pi camera stack has transitioned from the legacy MMAL stack 
 More technically, raw buffers flow in a loop between the libcamera `CameraGrabber` and the OpenGL `GlHsvThresholder`, with an OpenCV `Mat` being formed from a copy of the data after it reaches the CPU but before the buffer is returned.
 
 
-...
+```
 |libcamera    |  ------>  |OpenGL     |
 |CameraGrabber|  <------  |Thresholder|
                                    |
                                    |
                                    |
 |PhotonVision CPU Code|  <-------  /
-...
+```
 
 These transfers are backed by concurrent queues, allowing all 3 components to run in their own threads, and keep data at their own rate. This may have issues if one of the components backs up, but that hopefully should not be an issue.
 
