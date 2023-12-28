@@ -4,6 +4,19 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 
 # 2023
 
+## Dec 27, 2023
+
+* 10 days to kickoff!
+* Aruco-nano exposed as a toggle switch? And hook in adaptive thresh/other tuning things from normal Aruco
+* Download/upload camera calibration coefficients per-resolution would be sweet
+* Publish protobuf alongside Packets. Re: Peter - quickbuf is gone?? Replaced with python?? Look into... but quickbuf works fine for now. Duplicate java sources bug actually fixed!
+* Chris - status LEDs. More thought on how this works with multi-cam, maybe hardware per camera? Only useful for LL/Glowo/Snakeye. As is, one global set of status LEDs and results are ORed together. Can be aggressive with merging (just double check Jackson is happy with serde)
+* NetworkManager (i hate networking): Add user input before going and installing NetworkManager? "I'm gunna go install XYZ, if you don't say yes I won't be able to do Y". Also add disable-networking flag to systemd based on user input in install script? (And a send it flag for headless installs)
+* photon-image-modifier -- generates LL/Pi images from known good base. Pretty great. Need to update CI to pull those in instead.
+* pose_calib_native -- Probably won't ship this season. RT13's got that standalone thing. Might be worth mainlining and shipping a standalone JAR and shoving in mrcal if we can't get this working.
+* Anand's OPi5 guide -- can we copy/paste this into our docs? [ours](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/orange-pi.html) is pretty bare-bones rn
+* Calibration visualization/improvements -- cut in config file changes to start saving calibration observations, even if we don't show the data right now. 
+
 ## May 29, 2023 at 6:00 PM PT
 
 * How do we wanna deal with multi-tag and tag filtering?
