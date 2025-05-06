@@ -2,6 +2,12 @@ Welcome to the PhotonVision Meeting Notes Page!
 
 All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and are planned in the #meetings channel. Feel free to drop in!
 
+# 2025
+
+## May 9, 2025
+
+* Lorem ipsum
+
 # 2024
 
 ## June 2, 2024
