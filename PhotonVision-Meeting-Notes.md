@@ -6,7 +6,23 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 
 ## May 9, 2025
 
-* Lorem ipsum
+* Feedback Thread
+  * Docs
+    * We should clean them up, make sure there's no outdated information
+    * Quick-Start should be made even more opinionated (recommend opi5 only)
+* Future Direction
+  * We want to stay accessible for lower-level teams
+* Features
+  * Web-app for calibration (step by step, with verification for sane values)
+
+* Fix OV9281 auto-exposure bug!!!
+
+* Code driven configuration? (PV Pro)
+  * Mutually exclusive with GUI
+
+* Networking
+  * You can make a coproc unreachable by setting a bad static IP
+  * 
 
 # 2024
 
