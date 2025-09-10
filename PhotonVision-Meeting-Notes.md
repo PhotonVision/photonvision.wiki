@@ -28,8 +28,10 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
   * Object Detection should be easy-ish, just gotta get that JNI
   * Image is a little bit harder, but we're hoping to have one ready for september, and then 
 
-* Hailo JNI for LL4
-  * No hailo support outside of that
+* LL4 Support
+  * Object detection with hailo
+    * No hailo support outside of that
+  * Gyro support
 
 # 2024
 
