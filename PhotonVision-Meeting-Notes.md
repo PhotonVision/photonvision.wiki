@@ -48,6 +48,12 @@ Jade thoughts:
 - recording
   - hardware acceleration, links into what matt talked about
   - make it sync with a log in ascope
+- object pose estimation
+  - could be good to look into things like 6d pose est models
+  - obb?
+- hw accelerated tags
+  - halide?
+  - cuda tags?
 
 # 2025
 
