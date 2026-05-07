@@ -4,7 +4,7 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 
 # 2026
 
-## RoboRIO is dead. Long live systemcore.
+## May 9: RoboRIO is dead. Long live systemcore.
 
 Matt's thoughts:
 
