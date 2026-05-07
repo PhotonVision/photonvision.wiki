@@ -42,6 +42,7 @@ Jade thoughts:
   - hailo didnt happen last year hopefully can this year?
   - cpu support for testing
   - other platforms? amd npu/gpu? cuda?
+  - more automated testing !!
 - gyro on coprocessor estimation
   - matt mentioned above adds complexity for a few reasons
   - worth it with systemcore?
