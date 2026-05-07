@@ -19,7 +19,7 @@ Matt's thoughts:
   - My major question marks here are just about how this integrates. Is it a unique pipeline with lots of duplicate code? Same pipeline with a checkbox?
     - This is a two way door. We can merge as is and change later, as long as its within the offseason.
 - Code cleanup. We aren't churning enough. Need to get more people developing new code (welcome!) and some old code getting refactored too
-  - @thatcomputerguy -- thanks for taking on moving away from Jackson + cleaning up database code!
+  - @thatcomputerguy0101 -- thanks for taking on moving away from Jackson + cleaning up database code!
 - ML model conversion notebooks seemed largely to work this year. Any additional feedback from users who trained a custom model?
 - Moving python to semiwrap is (to me) imparitive for reducing our code duplication in photon-lib
   - Explore how LLM tools can help maintain parity across our 3 languages
@@ -28,7 +28,12 @@ Matt's thoughts:
   - Robot to camera transform visualization
   - Calibration best practices -- still seeing teams do the dance poorly. Do our docs need more example videos?
 - Architecture discussion around https://github.com/PhotonVision/photonvision/pull/2440 . In general I've been hesitent to do this -- passing data from robot controller -> coprocessor exposes us to latency compensation and syncronization issues. Let's see if we can push to keep all of this logic in robot code.
-
+- **Support for more ML backends** -- thanks for championing this, @spacey-sooty ! Where did we land on Ryzen AI again?
+  - Great opportunity for some new contributors to help grow the backend
+- UI QOL suggestions! While not breaking muscle memory is good, we should keep iterating and imrpoving. We've largely looked the same since 2021, but the scope has grown a lot. 2027 could be a radical redesign, if anyone is sufficiently motivated.
+  - Little things -- like calibration dropdowns remembering how large your chessboard is (annoying pain points)
+  - Also larger things -- what sucks about our UX? Not being able to switch cameras between physical ports for one
+  - @thatcomputerguy0101 has expanded our GPIO support, but there is still no UI configurator for it. Should there be?
 - **Looking for gtsam champions!** github.com/mcm001/gtsam-playground is a good starting point. Would like additional investigation into latency comp/splicing observation factors in instead of snapping to nearest. WPILib has a thirdparty-gtsam repo working already -- just moving this into the robot process, playing around. Very good IIC bait/resume project
 
 
