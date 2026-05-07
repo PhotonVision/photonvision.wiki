@@ -57,6 +57,18 @@ Jade thoughts:
   - cuda tags?
 - calib videos?
 
+@thatcomputerguy0101
+* Metric unit calibration - most ChArUco boards are metric
+* IPV4LL support - makes bench setup easier, although there are some (potentially outdated) concerns with OM5P-AC compatibility
+  * USB ethernet gadget support? Allows connecting to the coprocessor's network over a UFP USB port, but configuration may be specific to each coprocessor family
+* More status LED support
+  * Green/Yellow for LL up to 3G (mostly done)
+  * Addressable (APA102/DotStar?) for future Luma
+* Button on LL cameras:
+  * For reset IP address on long press
+  * For capturing calibration images?
+* Is Libcamera 0.7 ISP support useful for hardware acceleration?
+
 # 2025
 
 ## May 9, 2025
