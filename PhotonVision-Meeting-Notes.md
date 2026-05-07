@@ -15,7 +15,7 @@ Matt's thoughts:
   - https://github.com/mcm001/v4l2-hevc-meme/tree/main has the scaffolding for a RTSP server implementation, libavformat/libavcodec for RTP generation
   - HEVC NALs over [libdatachannel](https://github.com/paullouisageneau/libdatachannel) seems like a better future direction than RTP/RTSP to me. FRC continues to move towards webtech, and limelight has their whole WebRTC/WHEP thing -> https://github.com/Gold872/elastic_dashboard/pull/359
   - The coprocessors most people use have support for HEVC hardware encode and decode. Pi CMs will have to be the odd thing out
-- **AI-bound-box apriltag detection **is another priority this offseason
+- **AI-bound-box apriltag detection** is another priority this offseason
   - My major question marks here are just about how this integrates. Is it a unique pipeline with lots of duplicate code? Same pipeline with a checkbox?
     - This is a two way door. We can merge as is and change later, as long as its within the offseason.
 - Code cleanup. We aren't churning enough. Need to get more people developing new code (welcome!) and some old code getting refactored too
@@ -29,7 +29,7 @@ Matt's thoughts:
   - Calibration best practices -- still seeing teams do the dance poorly. Do our docs need more example videos?
 - Architecture discussion around https://github.com/PhotonVision/photonvision/pull/2440 . In general I've been hesitent to do this -- passing data from robot controller -> coprocessor exposes us to latency compensation and syncronization issues. Let's see if we can push to keep all of this logic in robot code.
 
-- **Looking for gtsam champions! **github.com/mcm001/gtsam-playground is a good starting point. Would like additional investigation into latency comp/splicing observation factors in instead of snapping to nearest. WPILib has a thirdparty-gtsam repo working already -- just moving this into the robot process, playing around. Very good IIC bait/resume project
+- **Looking for gtsam champions!** github.com/mcm001/gtsam-playground is a good starting point. Would like additional investigation into latency comp/splicing observation factors in instead of snapping to nearest. WPILib has a thirdparty-gtsam repo working already -- just moving this into the robot process, playing around. Very good IIC bait/resume project
 
 
 # 2025
