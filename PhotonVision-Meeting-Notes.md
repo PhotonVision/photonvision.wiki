@@ -4,7 +4,7 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 
 # 2026
 
-## May 9: RoboRIO is dead. Long live systemcore.
+## May 9: RoboRIO is dead. Long live systemcore. 
 
 Matt's thoughts:
 
@@ -36,6 +36,18 @@ Matt's thoughts:
   - @thatcomputerguy0101 has expanded our GPIO support, but there is still no UI configurator for it. Should there be?
 - **Looking for gtsam champions!** github.com/mcm001/gtsam-playground is a good starting point. Would like additional investigation into latency comp/splicing observation factors in instead of snapping to nearest. WPILib has a thirdparty-gtsam repo working already -- just moving this into the robot process, playing around. Very good IIC bait/resume project
 
+Jade thoughts:
+- More object detection platforms
+  - Move to TFLite for opi
+  - hailo didnt happen last year hopefully can this year?
+  - cpu support for testing
+  - other platforms? amd npu/gpu? cuda?
+- gyro on coprocessor estimation
+  - matt mentioned above adds complexity for a few reasons
+  - worth it with systemcore?
+- recording
+  - hardware acceleration, links into what matt talked about
+  - make it sync with a log in ascope
 
 # 2025
 
