@@ -55,6 +55,7 @@ Jade thoughts:
 - hw accelerated tags
   - halide?
   - cuda tags?
+- calib videos?
 
 # 2025
 
