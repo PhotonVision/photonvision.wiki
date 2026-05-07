@@ -69,6 +69,12 @@ Jade thoughts:
   * For capturing calibration images?
 * Is Libcamera 0.7 ISP support useful for hardware acceleration?
 
+Sam thoughts
+- def want recording to improve LL parity
+- Churn pipeline indexing
+- Rubik NPU metrics
+- Limit apriltag IDs
+
 # 2025
 
 ## May 9, 2025
