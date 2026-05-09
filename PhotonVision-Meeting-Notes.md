@@ -52,7 +52,10 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - Rubik NPU metrics
   - craig will poke :pray:
 - bootstrap coproc database using json config
-
+- improve diagnostics for calibration
+  - consider adding the ability to export the raw camera model from calibration. this may require adding more things to the JNI
+  - add other visualizations from https://mrcal.secretsauce.net/docs-2.0/how-to-calibrate.html
+  - cross validation between two calibrations to verify quality of the calibration
 
 ### Preliminary notes
 
