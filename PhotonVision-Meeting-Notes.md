@@ -11,7 +11,17 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbotaniuman
 
 - Code-driven config:
-  - Not gonna happen with full config, pipeline settings can be exposed
+  - Not gonna happen with full config, pipeline settings can be exposed but it gets very complicated very fast
+- Ix-nay jetson-ay
+- HEVC/RTSP stuff goes to Matt
+- MLtag: still in the apriltag pipeline, punt it out to another tab next to apriltag
+  - Static cropping still needs to be tested
+  - If you don't have MLtag, allow static/dynamic cropping (possibly robot driver)
+- wrt rapid pipeline switching, we're positing it's an issue with setting the camera params, the reason it worked with LL is because it's CSI
+- CI testing for model conversion notebooks (runs like once a week, we just wanna know it's still working)
+- Some sort of python wrapper (exploratory phase, nothing definite)
+  - Blockly wrapper would probably go around python, that's blocked (get it) by wpilib finishing blockly stuff
+
 
 ### Preliminary notes
 
