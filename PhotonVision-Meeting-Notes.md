@@ -23,7 +23,10 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - Blockly wrapper would probably go around python, that's blocked (get it) by wpilib finishing blockly stuff
 - FTC support will prolly come if coprocs are allowed
 - camera viz would be a useful thing to add (or give teams a way to figure it out in PV)
-  - May be useful to have teams put the post into the coproc
+  - May be useful to have teams put the pose into the coproc
+- calib
+  - wither will update calib docs, Sam is going to record videos
+  - button to lazy load calib viz cause you get locked in otherwise (progress bar too)
 
 ### Preliminary notes
 
