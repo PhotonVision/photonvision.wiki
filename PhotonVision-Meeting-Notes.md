@@ -4,7 +4,16 @@ All meetings are hosted on [our discord](https://discord.com/invite/KS76FrX) and
 
 # 2026
 
-## May 9: RoboRIO is dead. Long live systemcore. 
+## May 9: RoboRIO is dead. Long live systemcore.
+
+### Meeting notes
+
+In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbotaniuman
+
+- Code-driven config:
+  - Not gonna happen with full config, pipeline settings can be exposed
+
+### Preliminary notes
 
 Matt's thoughts:
 
