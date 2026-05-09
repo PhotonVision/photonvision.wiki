@@ -33,7 +33,9 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - OD backends
   - Ryzen AI is happening? maybe?
   - tflite CPU should be easy enough
-  - opi mesa delegate coming soon:tm: :crossed_fingers: 
+  - opi mesa delegate coming soon:tm: :crossed_fingers:
+- UI stuff
+  - switching ports is priority
 
 
 ### Preliminary notes
