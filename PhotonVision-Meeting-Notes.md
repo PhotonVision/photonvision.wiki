@@ -16,7 +16,7 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - HEVC/RTSP stuff goes to Matt
 - MLtag: still in the apriltag pipeline, punt it out to another tab next to apriltag
   - Static cropping still needs to be tested
-  - If you don't have MLtag, allow static/dynamic cropping (possibly robot driver)
+  - If you don't have MLtag, allow static/dynamic cropping (possibly robot driven)
 - wrt rapid pipeline switching, we're positing it's an issue with setting the camera params, the reason it worked with LL is because it's CSI
 - CI testing for model conversion notebooks (runs like once a week, we just wanna know it's still working)
 - Some sort of python wrapper (exploratory phase, nothing definite)
