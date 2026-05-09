@@ -54,7 +54,7 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - bootstrap coproc database using json config
 - improve diagnostics for calibration
   - consider adding the ability to export the raw camera model from calibration. this may require adding more things to the JNI
-  - add other visualizations from https://mrcal.secretsauce.net/docs-2.0/how-to-calibrate.html
+  - add other visualizations from https://mrcal.secretsauce.net/how-to-calibrate
   - cross validation between two calibrations to verify quality of the calibration
 
 ### Preliminary notes
