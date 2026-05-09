@@ -43,6 +43,15 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - GPIO UI coming soon, but blocked by GPIO finalization
 - GTSAM
   - Jesse is interested
+- gyro on coproc
+  - needs transform on coproc
+  - eeshwar said they've got a PR :eyes:
+- recording
+  - document OBS and give a way to sync with logs
+  - current goal is recording on coproc (bandwidth limits)
+- Rubik NPU metrics
+  - craig will poke :pray:
+
 
 ### Preliminary notes
 
