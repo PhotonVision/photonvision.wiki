@@ -27,6 +27,8 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - calib
   - wither will update calib docs, Sam is going to record videos
   - button to lazy load calib viz cause you get locked in otherwise (progress bar too)
+  - allow for intermittent review while calibrating
+  - snapshots on a timer
 
 ### Preliminary notes
 
