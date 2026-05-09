@@ -34,9 +34,15 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - Ryzen AI is happening? maybe?
   - tflite CPU should be easy enough
   - opi mesa delegate coming soon:tm: :crossed_fingers:
+  - HAILO is backlogged, needs someone to pick it up
+  - tests! we got CPU, let's use that to test stuff
 - UI stuff
   - switching ports is priority
-
+  - exporting calib is non-obvious
+  - way to export calib pictures from calib menung 
+  - GPIO UI coming soon, but blocked by GPIO finalization
+- GTSAM
+  - Jesse is interested
 
 ### Preliminary notes
 
