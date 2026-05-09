@@ -21,7 +21,8 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
 - CI testing for model conversion notebooks (runs like once a week, we just wanna know it's still working)
 - Some sort of python wrapper (exploratory phase, nothing definite)
   - Blockly wrapper would probably go around python, that's blocked (get it) by wpilib finishing blockly stuff
-
+- FTC support will prolly come if coprocs are allowed
+- camera viz would be a useful thing to add (or give teams a way to figure it out in PV)
 
 ### Preliminary notes
 
