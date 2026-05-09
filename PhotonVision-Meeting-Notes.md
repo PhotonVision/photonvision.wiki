@@ -51,6 +51,7 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - current goal is recording on coproc (bandwidth limits)
 - Rubik NPU metrics
   - craig will poke :pray:
+- bootstrap coproc using json config
 
 
 ### Preliminary notes
