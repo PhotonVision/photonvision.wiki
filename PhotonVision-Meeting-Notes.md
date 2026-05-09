@@ -30,6 +30,11 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - allow for intermittent review while calibrating
   - snapshots on a timer
   - explore video guide for off coproc
+- OD backends
+  - Ryzen AI is happening? maybe?
+  - tflite CPU should be easy enough
+  - opi mesa delegate coming soon:tm: :crossed_fingers: 
+
 
 ### Preliminary notes
 
