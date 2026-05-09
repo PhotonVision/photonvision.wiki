@@ -29,6 +29,7 @@ In attendance: Sam, Chris, Charlotte, Jade, Jesse, Rikhil, Banks, Craig, carbota
   - button to lazy load calib viz cause you get locked in otherwise (progress bar too)
   - allow for intermittent review while calibrating
   - snapshots on a timer
+  - explore video guide for off coproc
 
 ### Preliminary notes
 
