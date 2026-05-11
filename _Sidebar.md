@@ -1,12 +1,12 @@
-# Home
-
-- [[ Home ]]
+# [[ Home ]]
 
 # Technical Info
 
-- [[ Fiducial Tracking ]]
-- [[ GPU Acceleration ]]
+### [[ Fiducial Tracking ]]
+### [[ GPU Acceleration ]]
 
-# Meeting Notes
+# [[ Meeting Notes ]]
 
-- [[ Meeting Notes 2026 ]]
+### [[ Meeting Notes 2026 ]]
+### [[ Meeting Notes 2025 ]]
+### [[ Meeting Notes 2024 ]]
